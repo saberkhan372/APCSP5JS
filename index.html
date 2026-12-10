@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>APCSP5JS · AP CS Principles through p5.js</title>
+  <meta name="description" content="Teaching AP Computer Science Principles through creative coding with p5.js: unit maps, research and runnable sketches.">
+  <style>
+    :root {
+      --bg: #fbfaf7; --ink: #1d1d27; --muted: #5d5d6b; --line: #e3e0d8;
+      --card: #ffffff; --accent: #ed225d; --accent-ink: #b3123f;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #14141c; --ink: #ecebf2; --muted: #a5a4b3; --line: #2c2c3a; --card: #1c1c27; --accent: #ff5c8a; --accent-ink: #ff86a8; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink);
+      font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    a { color: var(--accent-ink); }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 0 24px; }
+    header { position: relative; overflow: hidden; border-bottom: 1px solid var(--line); }
+    #sky { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .hero { position: relative; padding: 72px 0 56px; pointer-events: none; }
+    .hero a { pointer-events: auto; }
+    .kicker { font-size: 14px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 8px; }
+    h1 { font-size: clamp(36px, 6vw, 56px); line-height: 1.05; margin: 0 0 16px; letter-spacing: -.02em; }
+    h1 span { color: var(--accent); }
+    .lede { font-size: 20px; max-width: 620px; margin: 0; color: var(--muted); }
+    .hint { font-size: 13px; color: var(--muted); margin-top: 20px; }
+    section { padding: 40px 0 8px; }
+    h2 { font-size: 24px; margin: 0 0 4px; }
+    .sub { color: var(--muted); margin: 0 0 20px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+    .card { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+      padding: 18px 20px; text-decoration: none; color: var(--ink); transition: border-color .15s, transform .15s; }
+    .card:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .card h3 { margin: 0 0 6px; font-size: 18px; }
+    .card p { margin: 0; color: var(--muted); font-size: 15px; }
+    .tag { display: inline-block; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 99px;
+      border: 1px solid var(--line); color: var(--muted); margin-bottom: 10px; }
+    .tag.now { color: var(--accent-ink); border-color: var(--accent); }
+    footer { margin: 48px 0 0; padding: 24px 0 40px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <canvas id="sky" aria-hidden="true"></canvas>
+    <div class="wrap hero">
+      <p class="kicker">AP Computer Science Principles</p>
+      <h1>Teaching AP CSP through <span>p5.js</span></h1>
+      <p class="lede">Unit maps, curriculum mapping, research and runnable sketches for teaching the course with creative coding, for 2026–27 and the 2027–28 redesign.</p>
+      <p class="hint">Click the sky to place stars.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <h2>Unit maps</h2>
+      <p class="sub">Year plans built around p5.js projects, mapped to the Big Ideas and learning objectives.</p>
+      <div class="grid">
+        <a class="card" href="docs/unit-map.html">
+          <span class="tag now">2026–27</span>
+          <h3>Unit map</h3>
+          <p>15 project entries across the five Big Ideas, with learning objectives, day estimates and a year sequence.</p>
+        </a>
+        <a class="card" href="docs/unit-map-2027-28.html">
+          <span class="tag">2027–28 draft</span>
+          <h3>Unit map for the redesign</h3>
+          <p>Redesigned units, p5.js projects, AI labs and model work, 150-day pacing and a register of guidance still pending.</p>
+        </a>
+      </div>
+    </section>
+
+    <section>
+      <h2>Research</h2>
+      <p class="sub">How p5.js fits the course, what already exists, and what was checked against College Board sources.</p>
+      <div class="grid">
+        <a class="card" href="research/p5-apcsp-framework-map.html">
+          <h3>p5.js and the AP CSP framework</h3>
+          <p>How p5.js fits the current course description and the 2027–28 redesign.</p>
+        </a>
+        <a class="card" href="research/p5-apcsp-resource-survey.html">
+          <h3>Resource survey</h3>
+          <p>Existing p5.js resources for AP CSP: curricula, Coding Train, university courses, the Create task, ml5.js and gaps.</p>
+        </a>
+        <a class="card" href="research/college-board-verification.html">
+          <h3>College Board verification notes</h3>
+          <p>The audit trail: sources, corrections and redesign details still unresolved.</p>
+        </a>
+      </div>
+    </section>
+
+    <section>
+      <h2>Sketches</h2>
+      <p class="sub">Runnable in the browser. Each one can also be pasted into the <a href="https://editor.p5js.org">p5.js Web Editor</a>.</p>
+      <div class="grid">
+        <a class="card" href="sketches/constellation-maker/">
+          <span class="tag">Practice</span>
+          <h3>Constellation Maker</h3>
+          <p>Click to place stars; nearby stars link up. A practice Create task example, not for final AP submission.</p>
+        </a>
+        <a class="card" href="https://github.com/saberkhan372/APCSP5JS/blob/main/sketches/constellation-maker/sketch.js">
+          <span class="tag">Source</span>
+          <h3>Read the sketch code</h3>
+          <p>The 37 lines behind Constellation Maker, including the student-developed procedure with a list parameter.</p>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p>Made by Saber Khan. AP and Advanced Placement are registered trademarks of College Board, which was not involved in these materials. The 2027–28 materials are based on preview documents and will change when final guidance is published.
+    · Shared under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://github.com/saberkhan372/APCSP5JS">Source on GitHub</a></p>
+  </footer>
+
+  <script>
+    // A tiny constellation sky in plain canvas, echoing the Constellation Maker sketch.
+    (function () {
+      const c = document.getElementById('sky');
+      const ctx = c.getContext('2d');
+      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let stars = [], w, h;
+      function resize() {
+        const r = c.getBoundingClientRect(), d = window.devicePixelRatio || 1;
+        w = r.width; h = r.height; c.width = w * d; c.height = h * d; ctx.setTransform(d, 0, 0, d, 0, 0);
+      }
+      function seed() {
+        stars = [];
+        const n = Math.round(w / 40);
+        for (let i = 0; i < n; i++) stars.push({ x: Math.random() * w, y: Math.random() * h,
+          vx: (Math.random() - .5) * .15, vy: (Math.random() - .5) * .15 });
+      }
+      function draw() {
+        ctx.clearRect(0, 0, w, h);
+        const ink = getComputedStyle(document.documentElement).getPropertyValue('--accent');
+        for (let i = 0; i < stars.length; i++) {
+          const s = stars[i];
+          if (!reduce) { s.x += s.vx; s.y += s.vy; if (s.x < 0 || s.x > w) s.vx *= -1; if (s.y < 0 || s.y > h) s.vy *= -1; }
+          for (let j = i + 1; j < stars.length; j++) {
+            const t = stars[j], d = Math.hypot(s.x - t.x, s.y - t.y);
+            if (d < 120) { ctx.globalAlpha = (1 - d / 120) * .35; ctx.strokeStyle = ink;
+              ctx.beginPath(); ctx.moveTo(s.x, s.y); ctx.lineTo(t.x, t.y); ctx.stroke(); }
+          }
+          ctx.globalAlpha = .6; ctx.fillStyle = ink; ctx.beginPath(); ctx.arc(s.x, s.y, 2.2, 0, 7); ctx.fill();
+        }
+        ctx.globalAlpha = 1;
+        if (!reduce) requestAnimationFrame(draw);
+      }
+      c.addEventListener('click', e => {
+        const r = c.getBoundingClientRect();
+        stars.push({ x: e.clientX - r.left, y: e.clientY - r.top, vx: 0, vy: 0 });
+        if (reduce) draw();
+      });
+      window.addEventListener('resize', () => { resize(); seed(); if (reduce) draw(); });
+      resize(); seed(); draw();
+    })();
+  </script>
+</body>
+</html>
