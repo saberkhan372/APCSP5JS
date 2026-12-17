@@ -24,6 +24,7 @@ Teaching AP Computer Science Principles through creative coding with p5.js.
 | Folder | What it is |
 | --- | --- |
 | [sketches/constellation-maker/](sketches/constellation-maker/) | Compare two orders of the same five stars. Practice only. Press R to reset. [Run it in the browser](https://saberkhan372.github.io/APCSP5JS/sketches/constellation-maker/), or paste `sketch.js` into the [p5.js Web Editor](https://editor.p5js.org). |
+| [Binary Light Board](sketches/binary-light-board/) | [Try it](https://saberkhan372.github.io/APCSP5JS/sketches/binary-light-board/). Toggle place values, add one and compare unsigned overflow and grayscale in 4 and 8 bits. |
 
 The sketches load p5.js 1.11.3 from the jsDelivr CDN, so they need an internet connection.
 

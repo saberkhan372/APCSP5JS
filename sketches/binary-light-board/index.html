@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Binary Light Board · AP CSP through p5.js</title>
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.11.3/lib/p5.min.js"></script>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #fbfaf7; color: #1d1d27; font: 17px/1.5 system-ui, sans-serif; }
+    main { width: min(92%, 760px); margin: 4vh auto; }
+    a { color: #ab1744; text-underline-offset: 3px; }
+    h1 { font-size: clamp(32px, 6vw, 48px); line-height: 1.1; letter-spacing: -.04em; margin: 28px 0 8px; }
+    p { margin: 6px 0 18px; }
+    #board { padding: clamp(10px, 3vw, 26px); background: #10122e; color: white; border-radius: 16px; }
+    .controls, .lamps { display: flex; gap: clamp(4px, 1vw, 10px); }
+    button { cursor: pointer; background: transparent; color: inherit; border: 1px solid #8387a2; border-radius: 8px;
+      font: 600 15px system-ui; padding: 0 clamp(8px, 2vw, 16px); min-height: 44px; }
+    button:hover { border-color: white; }
+    button:focus-visible { outline: 3px solid #ff9abb; outline-offset: 2px; }
+    .controls button:first-child { margin-right: auto; }
+    .controls button:nth-child(2) { color: #10122e; background: #ffabc4; border: none; }
+    .lamps { margin: 24px 0; justify-content: center; }
+    .lamps button { flex: 1; max-width: 90px; padding: 10px 0; min-width: 0; background: #1c2042;
+      color: #d8dbee; font: clamp(12px, 2.5vw, 17px) monospace; border-color: transparent; }
+    .lamps button:hover { border-color: #999eba; }
+    .lamps b { display: block; font-size: 18px; }
+    .lamps b::before { content: ""; display: block; margin: 12px auto; width: 68%; aspect-ratio: 1;
+      border-radius: 50%; background: #373e65; box-shadow: inset 0 2px 5px #090b26; }
+    .lamps [aria-pressed=true] b::before { background: radial-gradient(circle at 40% 36%, #fffbe3, #ffcf52 70%);
+      box-shadow: 0 0 18px #ffb64866; }
+    .summary { font-variant-numeric: tabular-nums; color: #d8dbee; }
+    .summary strong { color: white; font: 600 clamp(22px, 4vw, 32px) monospace; }
+    .shade { border-radius: 6px; font-size: 14px; text-align: center; padding: 6px; margin: 14px 0; }
+    .message { font-size: 15px; color: #ffcfde; }
+    h2 { font-size: 20px; margin: 22px 0 0; }
+  </style>
+</head>
+<body>
+<main>
+  <a href="../../">← AP CSP through p5.js</a>
+  <h1>Binary Light Board</h1>
+  <p>Switch on the lights to make 13. Each light adds the value above it. What changes when you add 1?</p>
+  <div id="board" role="group" aria-label="Unsigned binary light board"></div>
+  <h2>Where does the next bit go?</h2>
+  <p>Use 4 bits. Turn on all four lights. Predict what <strong>Add 1</strong> will do, then try it. The board simulates a fixed width. JavaScript can still represent 16.</p>
+  <p>Try 15 in both modes. Why does the same number give two shades of gray? Each scale runs from black at zero to white at its largest value.</p>
+  <a href="https://github.com/saberkhan372/APCSP5JS/blob/main/sketches/binary-light-board/sketch.js">Read the p5.js code ↗</a>
+</main>
+<script src="sketch.js"></script>
+</body>
+</html>
