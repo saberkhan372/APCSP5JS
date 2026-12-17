@@ -71,8 +71,8 @@ Algorithms and Programming is the largest share of the exam and the core of the 
 | 3.2 Generative pattern machine | Nested loops make tiled patterns and generative art. random() and noise() add variation, and a procedure with parameters, such as drawFlower(x, y, size), is called many times | AAP-2.J, AAP-2.K, AAP-3.A, AAP-3.B, AAP-3.C, AAP-3.D, AAP-3.E | 14 |
 | 3.3 Particle simulation and sorter | An array of particles (fireflies, raindrops or an epidemic model) with add, remove and traverse. Students then animate linear search, binary search and a sort, and time them on bigger lists. Add particle-label string expressions and compare equivalent algorithms | AAP-1.C, AAP-1.D, AAP-2.D, AAP-2.L, AAP-2.M, AAP-2.N, AAP-2.O, AAP-2.P, AAP-3.F, AAP-4.A, AAP-4.B | 19 |
 
-- **Exam link:** Project 3.3 is a rehearsal for the Create task. It needs a list, a procedure with a parameter, and sequencing, selection and iteration inside that procedure, which are the Personalized Project Reference requirements.
-- **Pseudocode gap:** JavaScript arrays start at index 0, but AP lists start at 1. Plan a short warm-up on this each week of the unit.
+- **Create practice.** In 3.3, identify where the program stores and uses a list to manage complexity. Find the student’s procedure and its call. Explain how a parameter affects the result and trace sequencing, selection and iteration inside the procedure. Follow the [student directions](https://apcentral.collegeboard.org/media/pdf/ap-csp-student-task-directions.pdf) for assessed work.
+- **Index warm-up.** In [Constellation Maker](../sketches/constellation-maker/), which pair does the loop compare when `i = 1`? JavaScript uses indices 0 and 1. Rewrite that comparison using positions 1 and 2 in 2026–27 AP pseudocode.
 - **(guess)** Undecidable problems (AAP-4.B) and heuristics (AAP-4.A) get one discussion day inside 3.3 rather than a sketch.
 - **(guess)** I keep p5.js code plain (functions and arrays, no classes) until 3.3, where a simple object per particle helps. Tell me if you want to avoid objects entirely.
 

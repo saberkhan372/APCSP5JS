@@ -1,23 +1,43 @@
-// Constellation Maker: classroom practice only, not a final AP Create submission.
-// Uses the p5.js library: https://p5js.org/
-// From docs/exam-practice.md. Click to place stars; close consecutive stars link.
-
+// Classroom practice only. Uses p5.js (https://p5js.org/).
+// Click the sky to add stars. Press R to reset.
 let stars = [];
 
 function setup() {
-  createCanvas(400, 400);
+  let sky = createCanvas(400, 400);
+  if (select("#sky")) sky.parent("sky");
+  noLoop();
 }
 
-function mousePressed() {
-  stars.push({ x: mouseX, y: mouseY });
+function mousePressed(event) {
+  if (event.target !== drawingContext.canvas) return;
+  if (mouseX >= 0 && mouseX < width && mouseY >= 0 && mouseY < height) {
+    addStar(mouseX, mouseY);
+  }
+}
+
+function addStar(x, y) {
+  stars.push({ x, y });
+  redraw();
+}
+
+function keyPressed() {
+  if (key === "r" || key === "R") resetSky();
+}
+
+function resetSky() {
+  stars = [];
+  for (let spot of selectAll("#sky button")) spot.removeAttribute("disabled");
+  redraw();
 }
 
 function draw() {
-  background(10, 10, 40);
+  background(16, 18, 46);
   fill(255);
   stroke(255);
   let links = drawConstellation(stars, 80);
-  text("Links: " + links, 10, 390);
+  let count = "Stars: " + stars.length + "   Links: " + links;
+  if (select("#count")) select("#count").html(count);
+  else text(count, 10, 390);
 }
 
 function drawConstellation(starList, maxDist) {

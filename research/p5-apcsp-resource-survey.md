@@ -78,7 +78,7 @@ What exists:
 - Official scoring commentaries and Chief Reader reports ([2024 report](https://apcentral.collegeboard.org/media/pdf/ap24-cr-report-computer-science-principles-set-2.pdf), [2025 report](https://apcentral.collegeboard.org/media/pdf/ap25-cr-report-computer-science-principles-set-1.pdf)): language neutral; the place to learn what scorers reject.
 - [Create Task Survival Guide](https://perryhighcs.github.io/Presentations/CSP/CreateTask/create-task-survival-guide.html) (Python, author unnamed): clearly states that event handlers like `onMousePress` do not count as student-developed procedures because the system calls them.
 - CodeTrain and the Code To Learn CSP community both include a Create task unit after p5.js programming units, but sample student work is gated behind CodeTrain PD.
-- This project's own "Constellation Maker" example in the [exam practice doc](https://claude.ai/artifact/UxSjDA7QAtWvBsc1NRvWuR).
+- [Constellation Maker](../sketches/constellation-maker/) is a classroom exercise for tracing a list and a procedure. Keep it separate from assessed work.
 
 p5.js pitfalls a teacher resource must address (from the requirements above; the p5 mapping is our inference, not College Board guidance):
 

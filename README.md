@@ -23,7 +23,7 @@ Teaching AP Computer Science Principles through creative coding with p5.js.
 
 | Folder | What it is |
 | --- | --- |
-| [sketches/constellation-maker/](sketches/constellation-maker/) | A practice Create task example; not for final AP submission. [Run it in the browser](https://saberkhan372.github.io/APCSP5JS/sketches/constellation-maker/), or paste `sketch.js` into the [p5.js Web Editor](https://editor.p5js.org). |
+| [sketches/constellation-maker/](sketches/constellation-maker/) | Compare two orders of the same five stars. Practice only. Press R to reset. [Run it in the browser](https://saberkhan372.github.io/APCSP5JS/sketches/constellation-maker/), or paste `sketch.js` into the [p5.js Web Editor](https://editor.p5js.org). |
 
 The sketches load p5.js 1.11.3 from the jsDelivr CDN, so they need an internet connection.
 

@@ -1,4 +1,10 @@
-# College Board verification — December 10, 2026
+# College Board verification · December 17, 2026
+
+**For teachers planning a workshop.** The [2026–27 exam](https://apcentral.collegeboard.org/courses/ap-computer-science-principles/exam) still uses Create. Use [Constellation Maker](../sketches/constellation-maker/) to practice tracing a list. Students must develop their own assessed work under the [student directions](https://apcentral.collegeboard.org/media/pdf/ap-csp-student-task-directions.pdf).
+
+For [2027–28](https://apcentral.collegeboard.org/courses/ap-computer-science-principles/redesign), plan for the required AI labs and check that each student can use a district-approved tool with their own written prompts. A p5.js drawing or an ml5.js classifier alone cannot establish access. Check the final course description in spring 2027 before committing to a project design. The [language restriction](https://apcentral.collegeboard.org/help-center/what-changing-2028-29-about-programming-languages-used-ap-computer-science-principles) starts with 2028–29 submissions. College Board expects the list by summer 2027. JavaScript remains unconfirmed.
+
+## December 10 audit
 
 Scope: the local unit map, exam practice, framework comparison and README. Sources below are College Board publications retrieved for this check. Local corrections have not been pushed to the linked Claude documents. Project fit, pacing and suggested p5/ml5 implementations remain curriculum judgments, not College Board approvals.
 
@@ -38,6 +44,6 @@ The announced fall 2027 change does not affect 2026-27. It includes four assesse
 
 The final CED is due in spring 2027, and the approved text-language list is due by summer 2027 for 2028-29 submissions. JavaScript approval and detailed ml5.js/project compliance remain unresolved. The local classifier and hand-coded-model suggestions are proposals. Neither Python nor a Python bridge is an established approved fallback. Do not carry current exam timing/weights forward to the redesigned exam without the final specifications, or treat absence of a topic in the preview as a definitive exam exclusion.
 
-## Validation limits
+## Scope of the December 17 check
 
-Checked source text, relevant PDF layout, local links, project/day arithmetic, LO identifiers, and deterministic code examples. This audit did not run the browser sketch, certify complete curriculum coverage, verify Python-library maintenance, or compare local exports byte-for-byte with the live Claude documents. The framework preview may change before final publication.
+Rechecked the current assessment dates, structure and student directions, the redesign requirements and timeline, and list indexing and assignment in the two frameworks. The December 10 mapping review stands separately. Classroom examples and pacing are teaching proposals. The final framework may change.

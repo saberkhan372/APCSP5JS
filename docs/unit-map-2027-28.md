@@ -6,7 +6,7 @@ This map uses p5.js as the main programming environment for the redesigned AP Co
 
 ## Status and assumptions
 
-- **ANNOUNCED:** A requirement or structure published on the [College Board redesign page](https://apcentral.collegeboard.org/courses/ap-computer-science-principles/redesign), checked December 10, 2026.
+- **ANNOUNCED:** A requirement or structure published on the [College Board redesign page](https://apcentral.collegeboard.org/courses/ap-computer-science-principles/redesign), checked December 17, 2026.
 - **PREVIEW:** Content or syntax in the [fall 2027 preview framework](https://apcentral.collegeboard.org/media/pdf/ap-computer-science-principles-course-framework-effective-fall-2027.pdf). Check against the final CED before teaching.
 - **PROPOSED:** Our project, assessment, sequencing or pacing choice. All projects and day allocations below have this status; they are not College Board-approved lessons.
 - **PENDING CB — G1–G6:** A decision dependent on final College Board guidance. The guidance register at the end names what must be resolved.
@@ -118,7 +118,7 @@ The protected periods are actual student work time, not teacher lectures. Recalc
 
 ## Assessment and pseudocode throughout the year
 
-Use the companion [2027–28 exam practice document](exam-practice-2027-28.md) for unit-aligned questions, AI scenarios and written classroom exercises. Its formats and feedback criteria are provisional teaching choices.
+**Try it in Unit 3.** In [Constellation Maker](../sketches/constellation-maker/), trace the consecutive pairs in each order. Which two positions does the loop compare when `i = 1`? Then predict what happens at exactly 80 units. Check the strict inequality in the code.
 
 **PROPOSED classroom routine:** Each week includes a short no-AI code trace or explanation, a p5 implementation task, and a comparison with preview pseudocode. Each unit ends with individual evidence of understanding plus the published check/task once available. Apply all five preview practices: design, develop, analyze, document and use computers responsibly.
 
@@ -131,7 +131,7 @@ Use the companion [2027–28 exam practice document](exam-practice-2027-28.md) f
 | Lists and procedures | Translate method names, indexing, calls and return values explicitly; preview syntax is not executable Python or JavaScript | PREVIEW; G1 |
 | AI reasoning | Explain data choices, model limitations, decisions, tests and consequences using the student’s own classroom work | PROPOSED preparation; G3/G4 for exam demands |
 
-**14-day review proposal:** four days of code/pseudocode analysis, three of data/networks/security, three of AI/impact reasoning, two of explaining original project decisions, and two of mixed practice with error analysis. **PENDING CB — G4:** Rebalance after exam weights and released examples appear. Do not present the old four written-response prompts, 70-question format or 70/30 weighting as the new exam specification. Use [current exam practice](exam-practice.md) selectively for concepts only; its reference sheet and assessment framing are for 2026–27.
+**14-day review proposal:** four days of code/pseudocode analysis, three of data/networks/security, three of AI/impact reasoning, two of explaining original project decisions, and two of mixed practice with error analysis. **PENDING CB — G4:** Rebalance after exam weights and released examples appear. Do not present the old four written-response prompts, 70-question format or 70/30 weighting as the new exam specification. Use the [2026–27 reference sheet](https://apcentral.collegeboard.org/media/pdf/ap-computer-science-principles-course-and-exam-description.pdf) only for comparison. Its lists begin at index 1, while the redesign preview starts at 0.
 
 ## Optional Unit 5 — Exploring Computing Technologies
 
@@ -172,7 +172,7 @@ Use the companion [2027–28 exam practice document](exam-practice-2027-28.md) f
 
 ## Sources and maintenance
 
-- [College Board redesign announcement](https://apcentral.collegeboard.org/courses/ap-computer-science-principles/redesign), checked December 10, 2026: announced structure, labs/tool access, project, audit and language timeline.
+- [College Board redesign announcement](https://apcentral.collegeboard.org/courses/ap-computer-science-principles/redesign), checked December 17, 2026: announced structure, labs/tool access, project, audit and language timeline.
 - [Preview revised framework, fall 2027](https://apcentral.collegeboard.org/media/pdf/ap-computer-science-principles-course-framework-effective-fall-2027.pdf): topic alignment and preview pseudocode. All references remain provisional until the final CED.
 - [Local framework comparison](../research/p5-apcsp-framework-map.md) and [verification notes](../research/college-board-verification.md): supporting analysis and distinctions from the current course.
 

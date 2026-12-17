@@ -9,13 +9,13 @@ Live doc: https://claude.ai/artifact/S5B4qSjwMnirwyorTVw5eT (original export; lo
 p5.js covers the programming core of both the current AP CSP course and the 2027-28 redesign well, and the redesign removes two major JavaScript translation hurdles: one-based indexing and REPEAT UNTIL. The two open risks are the AI Create Project, whose detailed implementation and scoring requirements remain pending, and the approved text-based language list for 2028-29, which College Board has not yet published.
 
 - **Current course (2026-27):** p5.js fits Big Ideas 1, 2 and 3 strongly, Big Idea 4 only through simulations, and Big Idea 5 through projects plus discussion. Unit map v1 already covers this; this doc adds the reference sheet and Create task checks.
-- **Redesign (2027-28):** The new pseudocode uses `=`, `print()`, `for`/`while` loops and zero-based lists. That removes the biggest JavaScript-to-exam translation gap in the current course.
+- **Redesign (2027-28):** The preview pseudocode uses `=`, `print()`, `for`/`while` loops and zero-based lists. That removes the biggest JavaScript-to-exam translation gap in the current course.
 - **AI Create Project:** p5.js plus ml5.js is a candidate approach to the published PPR parts (Procedure and Procedure Call, Data Collection, Model and Decision-Making) with a classifier students train in the browser; this is a curriculum proposal, not confirmed compliance. Students still need a district-approved AI tool for other course labs.
 - **Biggest unknown:** Whether JavaScript is on the approved language list for 2028-29 submissions. It is due by summer 2027. Python options could be explored later; neither their suitability nor a language approval should be assumed before the list appears.
 
 ## Sources and confidence
 
-Checked against the official publications on December 10, 2026. Framework requirements are distinguished from our p5.js teaching proposals. **(unconfirmed)** marks details not established by these sources. See [verification notes](college-board-verification.md).
+Checked December 10, 2026. Assessment and redesign guidance rechecked December 17. Framework requirements are distinguished from our p5.js teaching proposals. **(unconfirmed)** marks details not established by these sources. See [verification notes](college-board-verification.md).
 
 | Topic | Status |
 | --- | --- |
@@ -115,7 +115,7 @@ The redesign uses four assessed units in a recommended sequence and an optional 
 | AI | Current handout permits supplementary generative AI use with attribution and student understanding | Topics in Units 1, 2 and 4; writing code with and without AI; checking AI code; attribution | Add AI-assist and verify steps to existing projects |
 | Through-course task | Create performance task | AI Create Project with PPR parts for procedure, data collection, and model and decision-making | Pilot an AI application; validate against final directions |
 | Short tasks | No redesign-style AI labs | Required AI labs; Connect Tasks and Progress Checks | Sketches may supplement these; do not assume they replace official requirements |
-| Pseudocode | Arrow assignment, `DISPLAY`, `REPEAT`, 1-based lists | `=`, `print`, `for`/`while`, 0-based lists | Big win for JavaScript students |
+| Pseudocode | Arrow assignment, `DISPLAY`, `REPEAT`, 1-based lists | `=`, `print`, `for`/`while`, 0-based lists | The first index matches JavaScript in the preview. Assigning a list copies it there, but JavaScript assignment shares the array. |
 | Exam | 70 MCQ in 120 min (70%), Create + 2 written responses (30%) | Digital in Bluebook with MCQ and free response on the AI project; timing and weights **(unconfirmed)** | Wait for the final CED |
 | Language | Any language | Approved text-based list required from 2028-29 | JavaScript status **(unconfirmed)** |
 | Teacher setup | Course Audit as usual | Audit opens June 1, 2027; returning teachers need no new syllabus for 2027-28; all teachers need one for 2028-29 | Time to pilot p5 units in 2027-28 |
