@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Packet Journey · AP CSP through p5.js</title>
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.11.3/lib/p5.min.js"></script>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #fbfaf7; color: #1d1d27; font: 17px/1.5 system-ui, sans-serif; }
+    main { width: min(92%, 900px); margin: 4vh auto; }
+    a { color: #ab1744; text-underline-offset: 3px; }
+    h1 { font-size: clamp(34px, 6vw, 50px); letter-spacing: -.04em; line-height: 1.1; margin: 24px 0 10px; }
+    h2 { font-size: 20px; margin: 0 0 4px; }
+    p { margin: 6px 0 18px; }
+    article { display: grid; grid-template-columns: 3fr 2fr; gap: 5%; margin-top: 24px; }
+    #journey { min-width: 0; }
+    canvas { border-radius: 16px; }
+    button { cursor: pointer; color: #ab1744; border: 1px solid; background: transparent; min-height: 44px;
+      border-radius: 9px; font: 600 15px system-ui; padding: 0 12px; }
+    button:disabled { cursor: default; opacity: .55; }
+    button:focus-visible { outline: 3px solid #347ae5; outline-offset: 2px; }
+    #journey > button { margin: 12px 10px 0 0; }
+    [aria-pressed] { color: white; background: #24294c; border-color: #8992bc; min-width: 44px; }
+    .endpoint { border-radius: 50%; font-size: 18px; color: #10122e; background: #ffabc4; }
+    .endpoint[aria-pressed=true] { box-shadow: 0 0 0 2px #10122e, 0 0 0 4px white; }
+    .router[aria-pressed=true] { color: #74e4d3; border-color: currentColor; }
+    [role=status] { margin: 12px 0 2px; font-weight: 700; }
+    @media (max-width: 800px) {
+      main { max-width: 540px; margin: 20px auto; }
+      article { display: block; margin-top: 0; }
+      h2 { margin-top: 18px; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <a href="../../">← AP CSP through p5.js</a>
+  <h1>Packet Journey</h1>
+  <p>Send <strong>ROCKET</strong> in three packets. Choose a sender, A or B, then the other end. Which packet will arrive first?</p>
+  <article>
+    <div id="journey" role="group" aria-label="Network simulator"></div>
+    <div>
+      <h2>Follow the message</h2>
+      <p>One packet leaves each tick. With both routers online, packets alternate between North and South, starting with North. How can the receiver put <strong>1 RO · 2 CK · 3 ET</strong> back in order?</p>
+      <h2>Take a router offline</h2>
+      <p>Select North or South to switch it off and send again. What changes if both go offline?</p>
+      <p>This model uses fixed travel times. Real networks can have varying delays and more complex routing. No message leaves this page.</p>
+      <a href="https://github.com/saberkhan372/APCSP5JS/blob/main/sketches/packet-journey/sketch.js">Read the p5.js code ↗</a>
+    </div>
+  </article>
+</main>
+<script src="sketch.js"></script>
+</body>
+</html>

@@ -82,7 +82,7 @@ Networks are hard to code for real in a beginner p5.js sketch, so these projects
 
 | Project | What students build | LOs | Days |
 | --- | --- | --- | --- |
-| 4.1 Packet journey | Click two nodes on a drawn network. A message splits into numbered packets that take different routes, arrive out of order, and are reassembled. Students then delete a router and watch traffic reroute | CSN-1.A, CSN-1.B, CSN-1.C, CSN-1.E | 6 |
+| 4.1 [Packet Journey](../sketches/packet-journey/) | Click two nodes on a drawn network. A message splits into numbered packets that take different routes, arrive out of order, and are reassembled. Students then delete a router and watch traffic reroute | CSN-1.A, CSN-1.B, CSN-1.C, CSN-1.E | 6 |
 | 4.2 Parallel race | Animate one worker versus several workers finishing the same set of tasks. Students compute the speedup and find the step that cannot be split, which limits it | CSN-2.A, CSN-2.B | 4 |
 | 4.3 Internet vs Web unplugged + sketch | An unplugged protocol game, then a short sketch that loads a JSON file from a URL to show the Web running on top of the Internet | CSN-1.B, CSN-1.D | 3 |
 
