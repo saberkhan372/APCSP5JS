@@ -55,7 +55,7 @@ Data is where p5.js shines, because students can see bits, pixels and datasets a
 | --- | --- | --- | --- |
 | 2.1 [Binary Light Board](../sketches/binary-light-board/) | A row of 8 clickable bulbs that shows the decimal value, then a version with a 4-bit limit that visibly overflows | DAT-1.A, DAT-1.B, DAT-1.C | 6 |
 | 2.2 Pixel lab | Load a photo, read its pixels array, and write filters (grayscale, invert, posterize). Students then shrink the color depth (lossy) and compare it with a reversible run-length encoding exercise (lossless) | DAT-1.A, DAT-1.D, AAP-2.O | 7 |
-| 2.3 Data portrait | Load a CSV with loadTable (school survey, weather or a public dataset), clean it, and draw a custom chart. Students inspect metadata (source, collection date and units) and write three claims the chart supports and one it cannot | DAT-2.A, DAT-2.B, DAT-2.C, DAT-2.D, DAT-2.E | 9 |
+| 2.3 [Data Portrait](../sketches/data-portrait/) | Load a CSV with loadTable (school survey, weather or a public dataset), clean it, and draw a custom chart. Students inspect metadata (source, collection date and units) and write three claims the chart supports and one it cannot | DAT-2.A, DAT-2.B, DAT-2.C, DAT-2.D, DAT-2.E | 9 |
 
 - **Exam link:** Multiple-choice items often ask what can be learned from data versus metadata, and about rounding and overflow. Project 2.1 models fixed-width overflow; add a decimal-rounding demonstration. Metadata is addressed in 2.3.
 - **(guess)** Project 2.3 needs loops and arrays from Big Idea 3, so I place it after the first programming block in the pacing plan.

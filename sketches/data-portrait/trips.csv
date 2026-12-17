@@ -1,0 +1,10 @@
+id,minutes,mode
+A,10,Walk
+B,9,Bus
+C,12,Walk
+D,12,Bus
+E,14,Walk
+F,15,Bus
+G,16,Walk
+H,20,Bus
+I,,Bus

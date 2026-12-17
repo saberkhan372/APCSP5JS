@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data Portrait · AP CSP through p5.js</title>
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.11.3/lib/p5.min.js"></script>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #fbfaf7; color: #1d1d27; font: 17px/1.5 system-ui, sans-serif; }
+    main { width: min(90%, 860px); margin: 4vh auto; }
+    a { color: #ab1744; text-underline-offset: 3px; }
+    h1 { font-size: clamp(34px, 6vw, 50px); letter-spacing: -.04em; line-height: 1.1; margin: 24px 0 10px; }
+    h2 { font-size: 20px; margin: 20px 0 4px; }
+    p { margin: 6px 0 14px; }
+    .lesson { display: grid; grid-template-columns: 400px 1fr; gap: 6%; margin: 18px 0; }
+    #portrait { min-width: 0; }
+    label { display: flex; align-items: center; min-height: 44px; cursor: pointer; font-weight: 600; }
+    input { accent-color: #ab1744; margin: 0 10px 0 0; width: 20px; height: 20px; flex-shrink: 0; }
+    canvas { display: block; border-radius: 14px; }
+    [aria-live] { font-variant-numeric: tabular-nums; font-weight: 600; margin-top: 10px; }
+    @media (max-width: 790px) {
+      main { max-width: 400px; margin: 20px auto; }
+      .lesson { display: block; margin-top: 0; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <a href="../../">← AP CSP through p5.js</a>
+  <h1>Data Portrait</h1>
+  <p>Who had the longer average trip to school, walkers or bus riders?</p>
+  <div class="lesson">
+    <div id="portrait" role="group" aria-label="Trip times in minutes"></div>
+    <div>
+      <h2>One missing answer</h2>
+      <p>In this fictional survey, nine students reported how they got to school on October 6, 2026. Each line shows one trip in minutes. Student I took the bus but left the time blank.</p>
+      <p>Check the bus average by hand. Predict what will happen if you count the blank as zero, then try it.</p>
+      <h2>What can you claim?</h2>
+      <p>Which calculation would you publish? Explain who gets counted and what you still don’t know about the missing trip.</p>
+      <p>Write three claims the survey supports and one it can’t support. Can these nine responses tell you how everyone at school travels?</p>
+      <a href="trips.csv" download>Download the CSV</a> · <a href="https://github.com/saberkhan372/APCSP5JS/blob/main/sketches/data-portrait/sketch.js">Read the code ↗</a>
+    </div>
+  </div>
+</main>
+<script src="sketch.js"></script>
+</body>
+</html>
